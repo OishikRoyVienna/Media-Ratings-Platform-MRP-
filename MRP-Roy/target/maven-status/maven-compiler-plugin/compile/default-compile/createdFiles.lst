@@ -1,0 +1,12 @@
+db\RatingDao.class
+db\MediaDao.class
+server\UserHandler.class
+service\UserService.class
+db\DatabaseManager.class
+db\UserDao.class
+model\MediaEntry.class
+Main\Main.class
+model\Rating.class
+model\User.class
+server\MediaHandler.class
+service\MediaService.class
